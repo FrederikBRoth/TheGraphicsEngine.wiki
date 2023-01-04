@@ -5,4 +5,4 @@ Started out learning OpenGL for the umpteenth time, and i hope this is the time 
 This project will serve that purpose, and eventually (hopefully) i will have a very barebones graphics engine in which i can render a lot of stupid shit. Been fun so far
 
 ## Progress
-Went throug the LearnOpenGL book and done the "Getting Started" chapters. Created the skeleton for the CMake project and started abstraction of the OpenGL functions. 
+Went through the LearnOpenGL book and done the "Getting Started" chapters. Created the skeleton for the CMake project and started abstraction of the OpenGL functions. 
