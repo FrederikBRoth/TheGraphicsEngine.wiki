@@ -1,1 +1,1 @@
-This is the devlog.
+This is the devlog, where i do devlog things. Kinda coooool.
