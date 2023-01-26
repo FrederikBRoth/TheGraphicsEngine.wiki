@@ -4,4 +4,6 @@
    2. [Week 2 - 2023](https://github.com/FrederikBRoth/TheGraphicsEngine/wiki/Week-2-2022)
    3. [Week 3 - 2023](https://github.com/FrederikBRoth/TheGraphicsEngine/wiki/Week-3-2022)
    4. [Week 4 - 2023](https://github.com/FrederikBRoth/TheGraphicsEngine/wiki/Week-4-2022)
-   4. [Week 4 - 2023](https://github.com/FrederikBRoth/TheGraphicsEngine/wiki/Week-4-2022)
+   5. [Week 5 - 2023](https://github.com/FrederikBRoth/TheGraphicsEngine/wiki/Week-5-2022)
+   6. [Week 6 - 2023](https://github.com/FrederikBRoth/TheGraphicsEngine/wiki/Week-6-2022)
+   7. [Week 7 - 2023](https://github.com/FrederikBRoth/TheGraphicsEngine/wiki/Week-7-2022)
